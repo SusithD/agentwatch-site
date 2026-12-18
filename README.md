@@ -1,0 +1,50 @@
+# AgentWatch
+
+[Website](https://susithd.github.io/agentwatch-site/) · [Interactive playground](https://susithd.github.io/agentwatch-site/#playground) · [npm package](https://www.npmjs.com/package/agentwatch-local) · [Meet the creator](https://susithd.github.io/agentwatch-site/#creator)
+
+Review a coding agent’s work across Git repositories before handing it off. AgentWatch shows local edits, overlapping changes and missing checkouts in a single dashboard. Check GitHub on demand, or share a redacted report with an MCP client.
+
+![AgentWatch handoff review showing five changed files in payments-api and one missing checkout](screenshots/dashboard.jpg)
+
+## Try it in a minute
+
+Open the [playground](https://susithd.github.io/agentwatch-site/#playground) to walk through a pull request with sample data. To run the same kind of review on your Mac, use Node 24.18, npm 11 and Git at `/usr/bin/git`.
+
+```sh
+npx agentwatch-local@beta dashboard-demo
+```
+
+Open the private URL printed in your terminal. Select **Untracked** and search for `rates` to see which file would be left out of a commit. Press Ctrl+C to stop the demo.
+
+## Review your own repositories
+
+```sh
+npm install -g agentwatch-local@beta
+aw workspace
+```
+
+Add trusted checkouts, save your workspace, then select **Review handoff**. Workspaces start private. See the [npm package](https://www.npmjs.com/package/agentwatch-local) for installation and rollback instructions.
+
+## Screenshots
+
+All examples use disposable repositories or simulated pull requests. Select any screenshot to see it at full size.
+
+| Connect a workspace | Inspect an untracked file |
+| --- | --- |
+| [![Workspace form with a sample Git checkout and a missing repository](screenshots/setup.jpg)](screenshots/setup.jpg) | [![File inspector showing why rates.json will be excluded from the next commit](screenshots/inspection.jpg)](screenshots/inspection.jpg) |
+
+### Review a pull request
+
+The [playground](https://susithd.github.io/agentwatch-site/#playground) lets you stage edits, simulate a push and check how CI changes for a new commit. These actions run in your browser.
+
+[![Sample GitHub and CI panel with three passing checks for the Express checkout pull request](screenshots/playground.jpg)](https://susithd.github.io/agentwatch-site/#playground)
+
+[![Mobile dark theme showing the same file review](screenshots/mobile.jpg)](screenshots/mobile.jpg)
+
+## Beta and licensing
+
+AgentWatch is proprietary beta software by [Susith Deshan Alwis](https://susithd.github.io/agentwatch-site/#creator). Local use is free, including internal work. Redistribution requires written permission. See LICENSE in the npm package.
+
+## Website
+
+[![AgentWatch homepage](screenshots/website.jpg)](https://susithd.github.io/agentwatch-site/)
