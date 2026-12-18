@@ -47,4 +47,6 @@ AgentWatch is proprietary beta software by [Susith Deshan Alwis](https://susithd
 
 ## Website
 
+The website uses **React, TypeScript and Vite**. React prerenders the page and hydrates the playground in the browser. This repository hosts the generated site and screenshots for GitHub Pages. The component source lives in the private AgentWatch repository. Changes to the generated files are replaced by the next build.
+
 [![AgentWatch homepage](screenshots/website.jpg)](https://susithd.github.io/agentwatch-site/)
