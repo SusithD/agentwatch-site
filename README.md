@@ -8,13 +8,33 @@ Review a coding agent’s work across Git repositories before handing it off. Ag
 
 ## Try it in a minute
 
-Open the [playground](https://susithd.github.io/agentwatch-site/#playground) to walk through a pull request with sample data. To run the same kind of review on your Mac, use Node 24.18, npm 11 and Git at `/usr/bin/git`.
+Open the [playground](https://susithd.github.io/agentwatch-site/#playground) to walk through a pull request with sample data. To run the same kind of review on macOS or Ubuntu 24.04, use Node 24.18, npm 11 and Git at `/usr/bin/git`.
 
 ```sh
 npx agentwatch-local@beta dashboard-demo
 ```
 
 Open the private URL printed in your terminal. Select **Untracked** and search for `rates` to see which file would be left out of a commit. Press Ctrl+C to stop the demo.
+
+On macOS, the [Homebrew tap](https://github.com/SusithD/homebrew-agentwatch) installs the pinned 0.8.2 beta with Node 24.
+
+```sh
+brew tap susithd/agentwatch
+brew install susithd/agentwatch/agentwatch
+aw dashboard-demo
+```
+
+## Platform and version coverage
+
+Use the published beta for local reviews on macOS or Ubuntu 24.04. Native Windows support is limited to disposable demos.
+
+| Platform | 0.8.2 beta |
+| --- | --- |
+| macOS | Local workspace, session history, dashboard, MCP and disposable demos |
+| Ubuntu 24.04 | Local workspace and demos with Git at `/usr/bin/git` and private POSIX storage |
+| Native Windows | `demo`, `dashboard-demo` and `serve-demo` with Git for Windows in its default location. Real workspace commands are blocked. |
+
+Open **History** to check the last event from each provider and test the collector without writing to your session history.
 
 ## Review your own repositories
 
